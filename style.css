@@ -8,7 +8,6 @@ body {
 } 
 /* placed at bottom of page */
 .cc {
-    border: 10px snow;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -19,13 +18,7 @@ body {
     transform: translateX(-50%);
     width: 100%;
 }
-.dot {
-    height: 500px;
-    width: 500px;
-    border-radius: 50%; /* Makes the shape perfectly round */
-    display: inline-block;
-    background-color: #bbb;
-}
+
 #pointer {
     rotate: -22deg; 
     position: absolute;
@@ -34,4 +27,30 @@ body {
     transform: translate(0, -50%);
     width: 200px; /* Adjust the size of the image as needed */
     height: auto;
+}
+.dot {
+    height: 500px;
+    width: 500px;
+    border-radius: 50%;
+    display: inline-flex;
+    justify-content: center;  /* Flawless horizontal centering */
+    align-items: center;      /* Flawless vertical centering */
+    background-color: #bbb;
+}
+
+#rotate-button {
+    font-size: 16px;
+    border-radius: 50%;
+    height: 50px;
+    width: 50px;
+    cursor: pointer;
+    /* Centering the text inside the button */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+li {
+    list-style: none;
+    font-size: 24px;
+    margin: 10px 0;
 }
